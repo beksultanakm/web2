@@ -49,4 +49,3 @@ In Assignment 1 these were written by hand:
 ## AI usage statement
 
 I used Claude (Anthropic) to generate the project code, the sample data, the Postman collection and this README.
-# web2
